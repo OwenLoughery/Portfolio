@@ -6,7 +6,7 @@ This project implements:
 2. A Concordance program that builds an alphabetical index of words and the
    line numbers where they appear
 
-All data structures and algorithms were implemented from scratch — no Python
+All data structures and algorithms were implemented from scratch. No Python
 dictionary or built-in maps were used.
 
 

@@ -5,7 +5,7 @@ This project implements two fundamental graph algorithms:
 1. **Connected Components** using Depth-First Search  
 2. **Bipartite (2-color) Testing** using Breadth-First Search  
 
-Graphs are stored using custom Graph and Vertex classes — with queues and
+Graphs are stored using custom Graph and Vertex classes, with queues and
 stacks implemented from scratch.
 
 ---

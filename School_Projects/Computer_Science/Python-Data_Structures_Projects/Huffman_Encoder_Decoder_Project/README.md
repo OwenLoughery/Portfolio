@@ -46,8 +46,8 @@ bit-level writing/reading, and full unit testing.
 
 Two full testing suites:
 
-- `huffman_tests.py` — required public tests
-- `huffman_helper_tests.py` — complete internal test coverage
+- `huffman_tests.py`: required public tests
+- `huffman_decode_tests.py`: tests for decoding
 
 Includes edge cases:
 
